@@ -27,6 +27,10 @@ A **TimescaleDB cookbook** — time-series hypertables on Postgres. Honest statu
 
 Engineers who store time-series sensor and observation data in Postgres.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for clean-environment setup, verification, and optional live-tool prerequisites.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
