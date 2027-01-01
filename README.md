@@ -31,6 +31,8 @@ Engineers who store time-series sensor and observation data in Postgres.
 
 See [docs/installation.md](docs/installation.md) for clean-environment setup, verification, and optional live-tool prerequisites.
 
+For chunk sizing, compression, retention, and continuous aggregates, see [docs/hypertable-design.md](docs/hypertable-design.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
